@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>节奏反应游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1>节奏反应训练</h1>
+        </header>
+
+        <div class="game-stats">
+            <div class="stat">
+                <span class="stat-label">分数</span>
+                <span class="stat-value" id="score">0</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">连击</span>
+                <span class="stat-value" id="combo">0</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label perfect">Perfect</span>
+                <span class="stat-value" id="perfects">0</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label good">Good</span>
+                <span class="stat-value" id="goods">0</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label miss">Miss</span>
+                <span class="stat-value" id="misses">0</span>
+            </div>
+        </div>
+
+        <div class="difficulty-selector" id="difficultySelector">
+            <span class="difficulty-label">难度：</span>
+            <button class="difficulty-btn" data-difficulty="easy">简单</button>
+            <button class="difficulty-btn active" data-difficulty="normal">普通</button>
+            <button class="difficulty-btn" data-difficulty="hard">困难</button>
+        </div>
+
+        <div class="game-area" id="gameArea">
+            <div class="game-message" id="gameMessage">
+                <p>按 <span class="key-hint">空格键</span> 或点击目标开始游戏</p>
+            </div>
+        </div>
+
+        <div class="game-controls">
+            <button id="startBtn" class="control-btn">开始</button>
+            <button id="pauseBtn" class="control-btn" disabled>暂停</button>
+            <button id="restartBtn" class="control-btn">重新开始</button>
+        </div>
+
+        <div class="result-screen" id="resultScreen">
+            <div class="result-content">
+                <h2>游戏结束</h2>
+                <div class="result-stats">
+                    <div class="result-stat">
+                        <span class="result-label">最终分数</span>
+                        <span class="result-value" id="finalScore">0</span>
+                    </div>
+                    <div class="result-stat">
+                        <span class="result-label">最高连击</span>
+                        <span class="result-value" id="maxCombo">0</span>
+                    </div>
+                    <div class="result-stat">
+                        <span class="result-label perfect">Perfect</span>
+                        <span class="result-value perfect" id="finalPerfects">0</span>
+                    </div>
+                    <div class="result-stat">
+                        <span class="result-label good">Good</span>
+                        <span class="result-value good" id="finalGoods">0</span>
+                    </div>
+                    <div class="result-stat">
+                        <span class="result-label miss">Miss</span>
+                        <span class="result-value miss" id="finalMisses">0</span>
+                    </div>
+                    <div class="result-stat">
+                        <span class="result-label">命中率</span>
+                        <span class="result-value" id="accuracy">0%</span>
+                    </div>
+                    <div class="result-stat">
+                        <span class="result-label">总回合</span>
+                        <span class="result-value" id="totalRounds">0</span>
+                    </div>
+                </div>
+                <button id="playAgainBtn" class="control-btn">再玩一次</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
